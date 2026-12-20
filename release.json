@@ -1,0 +1,14 @@
+{
+  "version": "v0.1.0-alpha.1",
+  "date": "2026-12-15",
+  "iso": "simurvan-2026.12.15-x86_64.iso",
+  "size_bytes": 2038425600,
+  "sha256": "80859768d68347eba49591eaed053471292e46d00dc3eb194be1944e9bfc7f92",
+  "archive_item": "simurvan-0.1.0-alpha.1",
+  "github_release": "https://github.com/simurlabs/os/releases/tag/v0.1.0-alpha.1",
+  "github_iso": "https://github.com/simurlabs/os/releases/download/v0.1.0-alpha.1/simurvan-2026.12.15-x86_64.iso",
+  "sig": "https://github.com/simurlabs/os/releases/download/v0.1.0-alpha.1/simurvan-2026.12.15-x86_64.iso.sig",
+  "sha256_url": "https://github.com/simurlabs/os/releases/download/v0.1.0-alpha.1/simurvan-2026.12.15-x86_64.iso.sha256",
+  "release_key_primary": "8D349A107C5C2F7E9AB34F84F48E38ABAE38252A",
+  "release_subkey": "0885A0DEFBD3BC2118147A84C3400D97027FC2E2"
+}

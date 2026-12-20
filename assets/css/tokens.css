@@ -1,0 +1,312 @@
+/*
+ * The theme layer: the one place colours, type, space, motion and shape are
+ * defined. Every other rule in the site reads these variables by intent.
+ *
+ * The thirteen colour roles of each theme are copied from simurlabs/os
+ * (themes/*.toml) by tools/sync_os_data.py, between the markers below. The
+ * roles mean what docs/THEMES.md says: base is the back of everything,
+ * surface is windows and panels, raised is a row under the pointer, border
+ * is a hairline and never text, accent is what is chosen or in front.
+ */
+
+/* BEGIN THEMES (generated) */
+:root, [data-theme="sunset"] {
+  --c-base: #1A1216;
+  --c-surface: #21171C;
+  --c-raised: #2A1E24;
+  --c-border: #3F2D35;
+  --c-text: #F7EBE4;
+  --c-subtext: #D6C2BE;
+  --c-muted: #AE9893;
+  --c-accent: #F5BC7A;
+  --c-accent-soft: #503B31;
+  --c-turquoise: #6CCFC0;
+  --c-success: #92D19C;
+  --c-warning: #F2C66C;
+  --c-danger: #F18C76;
+  color-scheme: dark;
+}
+[data-theme="soar"] {
+  --c-base: #17152A;
+  --c-surface: #1D1B33;
+  --c-raised: #26233F;
+  --c-border: #39355A;
+  --c-text: #F1E8E4;
+  --c-subtext: #CBC0CF;
+  --c-muted: #A497AE;
+  --c-accent: #F4B987;
+  --c-accent-soft: #4C3E45;
+  --c-turquoise: #5FD4C6;
+  --c-success: #8FD6A0;
+  --c-warning: #F2C46B;
+  --c-danger: #F2908A;
+  color-scheme: dark;
+}
+[data-theme="calm"] {
+  --c-base: #181A26;
+  --c-surface: #1E202E;
+  --c-raised: #262938;
+  --c-border: #363A4E;
+  --c-text: #E7E2E0;
+  --c-subtext: #C1BCC4;
+  --c-muted: #9C98A6;
+  --c-accent: #E8B79A;
+  --c-accent-soft: #4A4146;
+  --c-turquoise: #7FC9C0;
+  --c-success: #93CDA2;
+  --c-warning: #E5C07E;
+  --c-danger: #E99A8E;
+  color-scheme: dark;
+}
+[data-theme="sunrise"] {
+  --c-base: #0F1C20;
+  --c-surface: #142429;
+  --c-raised: #1B2E34;
+  --c-border: #2A444C;
+  --c-text: #EEF2EC;
+  --c-subtext: #C1CFCB;
+  --c-muted: #98ACA8;
+  --c-accent: #EED79A;
+  --c-accent-soft: #444B42;
+  --c-turquoise: #5EC9D6;
+  --c-success: #8ED49B;
+  --c-warning: #F0BE6E;
+  --c-danger: #F09A86;
+  color-scheme: dark;
+}
+[data-theme="lagoon"] {
+  --c-base: #0C1A1D;
+  --c-surface: #112226;
+  --c-raised: #182C31;
+  --c-border: #264248;
+  --c-text: #F6EFE2;
+  --c-subtext: #D2C8B6;
+  --c-muted: #A99E8C;
+  --c-accent: #F0B25E;
+  --c-accent-soft: #424232;
+  --c-turquoise: #4FC7C9;
+  --c-success: #86D39A;
+  --c-warning: #F4CF77;
+  --c-danger: #F49480;
+  color-scheme: dark;
+}
+[data-theme="valley"] {
+  --c-base: #101726;
+  --c-surface: #151E30;
+  --c-raised: #1D273C;
+  --c-border: #2C3A56;
+  --c-text: #EEF1F6;
+  --c-subtext: #C4CBD8;
+  --c-muted: #9AA4B6;
+  --c-accent: #7FB3F0;
+  --c-accent-soft: #2C3F5A;
+  --c-turquoise: #63C7B4;
+  --c-success: #A7D27A;
+  --c-warning: #EDCB74;
+  --c-danger: #EF9A90;
+  color-scheme: dark;
+}
+[data-theme="dawn"] {
+  --c-base: #FBF7F3;
+  --c-surface: #F7F1ED;
+  --c-raised: #F2EBE6;
+  --c-border: #D9CCC6;
+  --c-text: #2A2F45;
+  --c-subtext: #454A61;
+  --c-muted: #5E6278;
+  --c-accent: #365E92;
+  --c-accent-soft: #D4D7DD;
+  --c-turquoise: #15625D;
+  --c-success: #2C7642;
+  --c-warning: #8A5A0C;
+  --c-danger: #923830;
+  color-scheme: light;
+}
+[data-theme="night"] {
+  --c-base: #14171D;
+  --c-surface: #1A1D24;
+  --c-raised: #222630;
+  --c-border: #323745;
+  --c-text: #ECE6D8;
+  --c-subtext: #C2BCAE;
+  --c-muted: #9A9588;
+  --c-accent: #D9B66C;
+  --c-accent-soft: #3A3324;
+  --c-turquoise: #5FC4B8;
+  --c-success: #7CCB8E;
+  --c-warning: #E8B35A;
+  --c-danger: #EC9A79;
+  color-scheme: dark;
+}
+[data-theme="porcelain"] {
+  --c-base: #F6F3EC;
+  --c-surface: #FFFDF8;
+  --c-raised: #ECEFF5;
+  --c-border: #D6DCE8;
+  --c-text: #13203F;
+  --c-subtext: #46536E;
+  --c-muted: #5D6785;
+  --c-accent: #1D44C2;
+  --c-accent-soft: #DCE6FB;
+  --c-turquoise: #0A6E6D;
+  --c-success: #23774A;
+  --c-warning: #9A5B00;
+  --c-danger: #B3261E;
+  color-scheme: light;
+}
+[data-theme="lapis"] {
+  --c-base: #0C1430;
+  --c-surface: #131D3F;
+  --c-raised: #1B2752;
+  --c-border: #2B3B6E;
+  --c-text: #EEF1F8;
+  --c-subtext: #B6C0DC;
+  --c-muted: #8E9AC0;
+  --c-accent: #86A8FF;
+  --c-accent-soft: #22346E;
+  --c-turquoise: #4FD1C5;
+  --c-success: #62D394;
+  --c-warning: #F2B54A;
+  --c-danger: #FF8577;
+  color-scheme: dark;
+}
+/* END THEMES */
+
+:root {
+  /* Semantic colour, by intent. */
+  --bg-page: var(--c-base);
+  --bg-surface: var(--c-surface);
+  --bg-raised: var(--c-raised);
+  --line: var(--c-border);
+  --line-strong: color-mix(in oklab, var(--c-text) 34%, transparent);
+  --fg: var(--c-text);
+  --fg-2: var(--c-subtext);
+  --fg-3: var(--c-muted);
+  --accent: var(--c-accent);
+  --accent-soft: var(--c-accent-soft);
+  --second: var(--c-turquoise);
+  --ok: var(--c-success);
+  --warn: var(--c-warning);
+  --danger: var(--c-danger);
+
+  --action-primary-bg: var(--c-accent);
+  --action-primary-fg: var(--c-base);
+  --action-primary-bg-hover: color-mix(in oklab, var(--c-accent) 84%, var(--c-text));
+  --action-primary-bg-active: color-mix(in oklab, var(--c-accent) 78%, var(--c-base));
+  --action-destructive-bg: var(--c-danger);
+  --action-destructive-fg: var(--c-base);
+  --action-destructive-bg-hover: color-mix(in oklab, var(--c-danger) 84%, var(--c-text));
+  --action-destructive-bg-active: color-mix(in oklab, var(--c-danger) 78%, var(--c-base));
+  --action-quiet-bg-hover: color-mix(in oklab, var(--c-raised) 86%, var(--c-text));
+  --interactive-selected-bg: var(--c-accent-soft);
+  --focus-ring: var(--c-accent);
+  --scrim: color-mix(in oklab, var(--c-base) 88%, transparent);
+  --scrim-soft: color-mix(in oklab, var(--c-base) 55%, transparent);
+  --glass: color-mix(in oklab, var(--c-surface) 86%, transparent);
+  --light: color-mix(in oklab, var(--c-accent) 45%, #fff);
+  --dim: #000;
+  --night-tint: #ff8a2a;
+
+  /* Type. Inter for the interface (the shell's own face), JetBrains Mono for
+     code (the OS's default monospace), Vazirmatn for Persian. */
+  --font-ui: "Inter", "Vazirmatn", system-ui, sans-serif;
+  --font-fa: "Vazirmatn", "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --t-xs: 0.75rem;
+  --t-sm: 0.875rem;
+  --t-md: 1rem;
+  --t-lg: 1.125rem;
+  --t-xl: 1.375rem;
+  --t-h4: 1.25rem;
+  --t-h3: clamp(1.375rem, 1.1rem + 1vw, 1.75rem);
+  --t-h2: clamp(2rem, 1.25rem + 3vw, 3.75rem);
+  --t-display: clamp(2.75rem, 1.2rem + 6vw, 6.25rem);
+  --lh-tight: 1.02;
+  --lh-head: 1.1;
+  --lh-body: 1.6;
+  --track-display: -0.04em;
+  --track-head: -0.025em;
+  --w-regular: 400;
+  --w-medium: 500;
+  --w-semi: 600;
+  --w-bold: 700;
+
+  /* Space: a 4 px rhythm with large jumps between sections. */
+  --s-1: 0.25rem;
+  --s-2: 0.5rem;
+  --s-3: 0.75rem;
+  --s-4: 1rem;
+  --s-5: 1.25rem;
+  --s-6: 1.5rem;
+  --s-8: 2rem;
+  --s-10: 2.5rem;
+  --s-12: 3rem;
+  --s-16: 4rem;
+  --s-20: 5rem;
+  --s-24: 6rem;
+  --s-section: clamp(4.5rem, 2.5rem + 5vw, 7.5rem);
+  --gutter: clamp(1.25rem, 0.6rem + 3vw, 3rem);
+  --wrap: 80rem;
+
+  /* Shape: every corner square, every edge a hairline (ADR 0185, 0248). */
+  --radius: 0;
+  --hair: 1px;
+  --frame: 2px;
+  --px-2: 2px;
+  --px-3: 3px;
+  --px-4: 4px;
+  --px-6: 6px;
+  --focus-width: 2px;
+  --focus-offset: 3px;
+  --target: 2.75rem;
+  --target-sm: 2.25rem;
+  --bar-h: 2.25rem;
+
+  /* Depth: most things are flat; panels float with one soft wide shadow. */
+  --shadow-float: 0 1.5rem 3.5rem -1rem color-mix(in oklab, var(--c-base) 60%, transparent), 0 0.25rem 0.75rem -0.25rem color-mix(in oklab, var(--c-base) 45%, transparent);
+  --shadow-lift: 0 0.75rem 2rem -0.75rem color-mix(in oklab, var(--c-base) 55%, transparent);
+
+  /* Motion: Simurvan's own curves (system/usr/share/simurvan/hypr/look.lua). */
+  --ease-glide: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-fold: cubic-bezier(0.4, 0, 0.9, 0.6);
+  --ease-drift: cubic-bezier(0.25, 0.8, 0.25, 1);
+  --ease-even: cubic-bezier(0.45, 0, 0.55, 1);
+  --d-fast: 110ms;
+  --d-base: 160ms;
+  --d-slow: 200ms;
+  --d-enter: 520ms;
+  --d-reveal: 900ms;
+
+  --d-spin: 700ms;
+  --d-blink: 1.1s;
+  --d-pulse: 900ms;
+  /* The Simurgh's entrance: a light along its lines (ADR 0077), then three
+     wing beats where it is (ADR 0085). */
+  --d-band: 620ms;
+  --d-band-step: 125ms;
+  --d-band-delay: 200ms;
+  --d-beat: 3s;
+  --d-beat-delay: 2.3s;
+  --d-glow: 5.4s;
+  --blur-glass: 14px;
+  --blur-lock: 18px;
+  --font-system: system-ui, sans-serif;
+
+  --opacity-disabled: 0.5;
+  --z-stage: 1;
+  --z-panel: 5;
+  --z-osd: 6;
+  --z-lock: 8;
+  --z-top: 50;
+  --z-toast: 60;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --d-fast: 0ms;
+    --d-base: 0ms;
+    --d-slow: 0ms;
+    --d-enter: 0ms;
+    --d-reveal: 0ms;
+  }
+}

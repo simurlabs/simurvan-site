@@ -1,0 +1,67 @@
+# Publishes the site to GitHub Pages on every push to main.
+# One-time setting: Settings, Pages, Source: GitHub Actions.
+name: Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Check release.json
+        run: |
+          python3 - <<'PY'
+          import json, re
+          r = json.load(open("release.json"))
+          need = ["version", "date", "iso", "size_bytes", "sha256", "archive_item",
+                  "github_release", "github_iso", "sig", "sha256_url",
+                  "release_key_primary", "release_subkey"]
+          missing = [k for k in need if k not in r]
+          assert not missing, f"release.json lacks {missing}"
+          assert re.fullmatch(r"v\d+\.\d+\.\d+(-[a-z]+\.\d+)?", r["version"]), r["version"]
+          assert r["archive_item"] == "simurvan-" + r["version"][1:], "archive_item must be simurvan-<version without v> (ADR 0174)"
+          assert re.fullmatch(r"[0-9a-f]{64}", r["sha256"]), "sha256 must be 64 hex digits"
+          assert re.fullmatch(r"simurvan-\d{4}\.\d{2}\.\d{2}-x86_64\.iso", r["iso"]), r["iso"]
+          for k in ["github_iso", "sig", "sha256_url"]:
+              assert r[k].endswith(r["iso"] + {"github_iso": "", "sig": ".sig", "sha256_url": ".sha256"}[k]), k
+          print("release.json ok:", r["version"], r["iso"])
+          PY
+
+      - name: Stage the site
+        run: |
+          mkdir _site
+          cp -r index.html 404.html release.json robots.txt sitemap.xml site.webmanifest \
+            favicon.svg favicon-32.png apple-touch-icon.png icon-512.png assets _site/
+
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

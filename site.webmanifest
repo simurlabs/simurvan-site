@@ -1,0 +1,13 @@
+{
+  "name": "Simurvan",
+  "short_name": "Simurvan",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#1A1216",
+  "theme_color": "#1A1216",
+  "icons": [
+    { "src": "favicon.svg", "type": "image/svg+xml", "sizes": "any" },
+    { "src": "icon-512.png", "type": "image/png", "sizes": "512x512" }
+  ]
+}

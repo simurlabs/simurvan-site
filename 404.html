@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="sunset">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Not here: Simurvan</title>
+<meta name="robots" content="noindex">
+<base href="/simurvan-site/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem("sv-theme"); } catch (e) {}
+  if (t && /^[a-z]{3,12}$/.test(t)) document.documentElement.setAttribute("data-theme", t);
+})();
+</script>
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<main class="lost">
+  <svg class="lost__bird" viewBox="182 194.5 660 635" aria-hidden="true"><use href="assets/img/simurgh/simurgh.svg#bird"/></svg>
+  <p class="eyebrow">404</p>
+  <h1 class="h2">This page flew off.</h1>
+  <p class="lost__lede">The address may be old, or mistyped. Everything about Simurvan is on the home page.</p>
+  <p class="lost__fa" lang="fa" dir="rtl">این صفحه پر کشیده و رفته. همه چیز دربارهٔ سیمروان توی صفحهٔ اصلیه.</p>
+  <p class="lost__go"><a class="btn btn--primary btn--lg" href="./">Back to Simurvan</a> <a class="btn btn--ghost btn--lg" href="./?lang=fa" lang="fa">بازگشت به سیمروان</a></p>
+</main>
+</body>
+</html>
