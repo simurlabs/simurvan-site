@@ -313,7 +313,7 @@ body { padding-block-end: var(--bar-h); }
 @keyframes thread { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 .sbar__bird { padding: 0; width: var(--bar-h); color: var(--accent); }
 .sbar__bird svg { width: 62%; fill: currentColor; }
-.sbar__bird:hover { color: var(--accent); background: color-mix(in oklab, var(--accent) 16%, transparent); }
+.sbar__bird:hover { color: var(--accent); background: var(--bg-raised); }
 .sbar__ws { display: none; align-items: center; gap: var(--px-4); padding-inline: var(--s-2); }
 .sbar__ws li { display: flex; }
 .sbar__ws a {

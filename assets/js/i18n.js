@@ -463,6 +463,7 @@ window.SV_I18N = {
    "microphone": "Microphone",
    "now": "now",
    "not_in_demo_long": "Not in this browser demo. On Simurvan it is one key away.",
+   "planned_long": "Planned for Simurvan, not built yet, so not in this demo either.",
    "app_terminal": "Terminal",
    "app_files": "Files",
    "app_browser": "Browser",

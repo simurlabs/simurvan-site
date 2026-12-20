@@ -54,6 +54,8 @@
       var v = fa ? L.fa[k] : enText[k];
       if (v !== undefined) el.innerHTML = v;
     });
+    // The update terminal is English; its one line of help follows the page.
+    var idle = $(".log__idle"); if (idle) idle.lang = fa ? "fa" : "en";
     enAttr.forEach(function (a) {
       var v = fa ? L.fa[a.key] : a.en;
       if (v !== undefined && v !== null) a.el.setAttribute(a.attr, v);
@@ -567,7 +569,8 @@
       cmd.className = "log__cmd";
       cmd.innerHTML = '<span class="t-mute">~ </span><span class="t-acc">\u203a</span> sudo simurvan update';
       log.appendChild(cmd);
-      var lg = t("log");
+      // What `simurvan update` prints is the OS's own English, as in the demo.
+      var lg = L.dyn.en.log;
       var seq = [["checks", lg.checks], ["fetch", lg.fetch], ["before", lg.before], ["snap1", lg.snap1], ["apply", lg.apply], ["snap2", lg.snap2]];
       var chain = Promise.resolve();
       var n = 0;

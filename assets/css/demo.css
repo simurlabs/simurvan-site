@@ -154,7 +154,7 @@
 .svd-cell .mut { color: var(--c-muted); font-size: 12px; }
 .svd-sep { align-self: center; width: 1px; height: 16px; background: var(--c-border); flex: none; }
 .svd-launch { width: var(--bar); padding: 0; justify-content: center; color: var(--c-accent); }
-.svd-launch:hover, .svd-launch.is-lit { background: color-mix(in oklab, var(--c-accent) 16%, transparent); color: var(--c-accent); }
+.svd-launch:hover, .svd-launch.is-lit { background: color-mix(in oklab, var(--c-accent) 16%, var(--c-surface)); color: var(--c-accent); }
 .svd-launch::before, .svd-launch::after { display: none; }
 .svd-launch svg { width: 22px; height: 22px; fill: currentColor; }
 .svd-wsl { display: flex; align-items: center; gap: 4px; padding: 0 8px; }

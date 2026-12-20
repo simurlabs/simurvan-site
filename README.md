@@ -5,38 +5,77 @@ Linux desktop that never breaks: <https://simurlabs.github.io/simurvan-site/>.
 
 One static page in English and Persian (full right-to-left), drawn from the
 OS's own language: the Sunset theme, the Simurgh, square corners, 1 px
-hairlines, saffron focus. It has a working recreation of the desktop (the bar,
-the Simurvan menu with live search, the Wi-Fi, Sound and Display panels, the
-on-screen level, the Themes room, the lock screen), a Themes room that recolours
-the whole site with any of the ten themes, a simulated update that fails and is
-rolled back, an annotated `system.toml`, the download with its checks, and the
-roadmap.
+hairlines, saffron focus. It tells Simurvan in eight chapters under a fixed
+bar that works like the OS's own bar (a cell per chapter, a clock, the theme,
+the language and the download):
+
+1. Try it: a picture of the desktop that opens the browser demo, full screen
+   or inside the page.
+2. It never breaks: a simulated update that is kept, or fails and is undone,
+   step by step as in the OS's `docs/ROLLBACK.md`.
+3. One file: an annotated `system.toml`.
+4. Themes: the Themes room, a live desktop that wears each of the ten themes,
+   their thirteen colours, and a button that dresses the whole page in one.
+5. The details: every panel and its key.
+6. Download, with the SHA-256 and the signature check.
+7. Roadmap.
+8. Contribute.
 
 ## How it is built
 
 No build step. Plain HTML, CSS and classic scripts, served as they are.
 
 ```
-index.html              the page (English text lives here)
-404.html                the page GitHub Pages shows for a missing address
-release.json            the current release: the one file to edit per release
-assets/css/tokens.css   the theme layer: every colour, size, curve and duration
-assets/css/site.css     the layout, mobile first, reading only tokens
-assets/js/data.js       themes and menu actions, generated from simurlabs/os
-assets/js/i18n.js       the Persian words, and the words the scripts write
-assets/js/app.js        everything that moves
-assets/img/wall/        the wallpapers as AVIF and WebP at 480, 960, 1600, 2560 px
-assets/img/simurgh/     the Simurgh and the 16 bands of its light trace
-assets/keys/release.asc Simurvan's release key (public half), for gpg
-assets/fonts/           Inter, JetBrains Mono and Vazirmatn (woff2, OFL)
-tools/sync_os_data.py   copies themes and actions from a checkout of the OS
-.github/workflows/      publishes to GitHub Pages on every push to main
+index.html                the page (English text lives here)
+404.html                  the page GitHub Pages shows for a missing address
+release.json              the current release: the one file to edit per release
+assets/css/tokens.css     the theme layer: every colour, size, curve and duration
+assets/css/site.css       the page's layout, mobile first, reading only tokens
+assets/css/demo.css       the demo's layout (loaded only when the demo opens)
+assets/js/data.js         themes and menu actions, generated from simurlabs/os
+assets/js/i18n.js         the Persian words, and the words the scripts write
+assets/js/app.js          everything on the page that moves; loads the demo
+assets/js/demo/demo.js    the desktop demo (loaded only when it is opened)
+assets/js/demo/os-data.js what the demo draws from, generated from simurlabs/os
+assets/img/wall/          the wallpapers as AVIF and WebP at 480, 960, 1600, 2560 px
+assets/img/simurgh/       the Simurgh and the 16 bands of its light trace
+assets/keys/release.asc   Simurvan's release key (public half), for gpg
+assets/fonts/             Inter, JetBrains Mono and Vazirmatn (woff2, OFL)
+tools/sync_os_data.py     copies themes, actions, icons and keys from the OS
+.github/workflows/        publishes to GitHub Pages on every push to main
 ```
 
 Classic scripts rather than modules, so the page also works opened straight
 from disk (`file://`), which the design checks below rely on. Every link is
 relative, so the site works under `/simurvan-site/` and at the root alike;
 only `404.html` names the base path, since it is served at any depth.
+
+## The desktop demo
+
+`assets/css/demo.css`, `assets/js/demo/os-data.js` and
+`assets/js/demo/demo.js` load only when a Try button is pressed (or warm up
+when the pointer reaches one), so the page itself does not carry them. The
+demo is Simurvan's desktop rebuilt for the browser from the OS's own source:
+the boot screen and the login, dwindle tiling on nine workspaces with the
+OS's gaps, border and curves, the bar and its panels, the Simurvan menu with
+live search, the keys panel, bar mode, the Themes room, the lock screen,
+notifications, a terminal with the OS's prompt and the `simurvan` command
+(`doctor`, `update`, `rollback`, `theme`, `config`, `status`), Neovim's look
+and Files.
+
+- Full screen, Chrome and Edge lock the keyboard (`navigator.keyboard.lock`),
+  so SUPER is the real SUPER key. Anywhere else Alt stands in for it, and the
+  demo says so. Esc held leaves full screen.
+- The demo is the OS, and the OS is English: the demo is always English and
+  left to right (`lang="en" dir="ltr"` on its root), whatever language the
+  page is in. The desktop pictures on the page (the Try picture, the Themes
+  room's preview, the update's terminal) are English for the same reason.
+- Every key in the OS's `docs/KEYBINDINGS.md` is in the keys panel. The few
+  the demo does not do are greyed there and show a "not in this demo"
+  notification when pressed; keys the OS itself has not built yet say
+  "planned".
+- Nothing in it touches the visitor's computer: the files, networks and
+  devices are samples, and `simurvan doctor` prints the checks' own words.
 
 ## Run it locally
 
@@ -79,19 +118,23 @@ the three GitHub addresses ending in the ISO's name). When the release key
 changes, replace `assets/keys/release.asc` with
 `packaging/simurvan-keyring/release.asc` from the OS repository.
 
-## Themes and menu actions
+## Data from the OS repository
 
-The ten themes and the Simurvan menu's actions come from the OS repository.
-After a theme or an action changes there:
+The themes, the menu's actions, the shell's line icons, the menu's tabs, the
+Themes room's accents, Neovim's start screen and the key tables all come from
+the OS repository. After one of them changes there:
 
 ```sh
 python3 tools/sync_os_data.py ../os
 ```
 
-It rewrites `assets/js/data.js` and the theme blocks of
-`assets/css/tokens.css`. A new theme with a wallpaper also needs its pictures
-in `assets/img/wall/` (`<name>-480/960/1600/2560` in `.avif` and `.webp`) and
-its Persian description in `assets/js/i18n.js` (`themes_fa`).
+It rewrites `assets/js/data.js`, `assets/js/demo/os-data.js`, the icon
+sprite in `index.html` (between its `BEGIN SPRITE` and `END SPRITE` markers)
+and the theme blocks of `assets/css/tokens.css` (between `BEGIN THEMES` and
+`END THEMES`). Run on an unchanged checkout it changes nothing. A new theme
+with a wallpaper also needs its pictures in `assets/img/wall/`
+(`<name>-480/960/1600/2560` in `.avif` and `.webp`) and its Persian
+description in `assets/js/i18n.js` (`themes_fa`).
 
 ## Rules this site keeps
 
@@ -113,7 +156,9 @@ its Persian description in `assets/js/i18n.js` (`themes_fa`).
 The design checks come from the ux-ui-agent-skills kit
 (`check_no_emoji.py`, `verify_states.mjs`, `verify_responsive.mjs`,
 `verify_keyboard.mjs`, `verify_rtl.mjs`, `verify_reduced_motion.mjs`,
-`axe_audit.mjs`, `slop_tells.mjs`, `taste_audit.mjs`, `lint_hardcodes.py`).
+`verify_target_size.mjs`, `axe_audit.mjs`, `slop_tells.mjs`,
+`taste_audit.mjs`, `lint_hardcodes.py`). The render gates take a file, so
+the demo is checked through a copy of `index.html` that opens it on load.
 
 ## Licences
 

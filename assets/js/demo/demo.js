@@ -346,6 +346,7 @@
     var FILES = OS.files || {};
     var TOML = ["schema_version = 1", "", "[appearance]", 'theme = "' + S.theme + '"', "reduced_motion = false", 'font = "JetBrains Mono"  # not applied yet', "", "[update]", "snapshot_before_update = true", "keep_snapshots = 10", 'channel = "stable"  # not applied yet', "", "[[project]]", 'name = "simurvan"', 'path = "~/code/simurvan"', 'icon = "code"', ""].join("\n");
     var tree = { d: {} };
+    function lookupRel(path) { var node = tree, parts = path.split("/"); for (var i = 0; i < parts.length; i++) { if (!node.d || !node.d[parts[i]]) return null; node = node.d[parts[i]]; } return node; }
     function put(path, content) {
       var parts = path.split("/"), node = tree;
       for (var i = 0; i < parts.length - 1; i++) { node.d[parts[i]] = node.d[parts[i]] || { d: {} }; node = node.d[parts[i]]; }
@@ -353,7 +354,10 @@
     }
     put(".config/simurvan/system.toml", TOML);
     Object.keys(FILES).forEach(function (p) { put(p, FILES[p]); });
-    ["code/simurvan/crates", "code/simurvan/shell", "Documents", "Downloads", "Pictures/Screenshots", "Videos"].forEach(function (p) { put(p, null); });
+    ["code/simurvan/crates", "code/simurvan/shell", "Documents", "Downloads", "Pictures/Screenshots", "Videos"].forEach(function (p) { if (!lookupRel(p)) put(p, null); });
+    // The folder names of simurlabs/os's crates/ and shell/ (names only, no files).
+    ["cli", "config", "doctor", "install-core", "installer", "status", "system", "theme"].forEach(function (c) { put("code/simurvan/crates/simurvan-" + c, null); });
+    ["bar", "components", "greeter", "launcher", "panels", "services", "settings"].forEach(function (c) { put("code/simurvan/shell/" + c, null); });
     put("code/simurvan/Cargo.toml", '[workspace]\nmembers = ["crates/*"]\nresolver = "2"\n\n[workspace.package]\nlicense = "GPL-3.0-or-later"\n');
     function norm(cwd, p) {
       if (!p || p === "~") return HOME;
@@ -439,7 +443,7 @@
         var args = line.replace(/^sudo\s+/, "").split(/\s+/);
         var cmd = args[0];
         var R = commands[cmd];
-        if (!R) { outText("bash: " + cmd + ": command not found"); done(127); return; }
+        if (!R) { outText(cmd + ": not in this browser demo. Type help to see what is."); done(127); return; }
         R(args.slice(1), sudo);
       }
       var commands = {
@@ -1119,7 +1123,7 @@
       tEl.querySelector("button").addEventListener("click", gone);
       setTimeout(gone, 6000);
     }
-    function notSupported(what) { notify("Simurvan", what, T("not_in_demo_long")); }
+    function notSupported(what, planned) { notify("Simurvan", what, T(planned ? "planned_long" : "not_in_demo_long")); }
 
     /* ---------------- The Simurvan menu ---------------- */
     var ACTIONS = (DATA.actions || []).filter(function (a) { return a.group && a.title; });
@@ -1558,7 +1562,7 @@
       if (sh) {
         if (c === "KeyT") return function () { if (S.room) closeRoom(false); else openRoom(); };
         if (c === "KeyS") return function () { notSupported(T("screenshot")); };
-        if (c === "KeyR") return function () { notSupported(T("record")); };
+        if (c === "KeyR") return function () { notSupported(T("record"), true); };
         if (c === "KeyP") return function () { notSupported(T("save_session")); };
         return null;
       }
@@ -1568,7 +1572,7 @@
         KeyB: function () { runAction("app:browser"); }, KeyN: function () { closeOverlays(); openWin("edit"); },
         KeyQ: function () { closeWin(); }, KeyF: toggleFull, KeyT: toggleFloat,
         Tab: function () { runAction("window:last"); }, KeyM: toggleFocus, KeyX: toggleBarMode, KeyP: toggleSwitcher,
-        KeyV: function () { notSupported(T("clipboard")); }, Backquote: function () { notSupported(T("prev_project")); }
+        KeyV: function () { notSupported(T("clipboard"), true); }, Backquote: function () { notSupported(T("prev_project")); }
       };
       return m[c] || null;
     }
