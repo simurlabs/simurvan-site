@@ -22,6 +22,33 @@ window.SV_DATA = {
     "success": "#92D19C",
     "warning": "#F2C66C",
     "danger": "#F18C76"
+   },
+   "ansi": [
+    "#2A1E24",
+    "#F18C76",
+    "#92D19C",
+    "#F2C66C",
+    "#94AEEA",
+    "#E39BC0",
+    "#6CCFC0",
+    "#D6C2BE",
+    "#AE9893",
+    "#F5A290",
+    "#AADDB2",
+    "#F7D896",
+    "#B0C4F0",
+    "#EDB6D3",
+    "#90DCD0",
+    "#F7EBE4"
+   ],
+   "derived": {
+    "on_accent": "#1A1216",
+    "turquoise_soft": "#323F40",
+    "danger_soft": "#4F3130",
+    "nv_cursorline": "#261B21",
+    "nv_func": "#94AEEA",
+    "nv_keyword": "#E39BC0",
+    "nv_module": "#90DCD0"
    }
   },
   {
@@ -44,6 +71,33 @@ window.SV_DATA = {
     "success": "#8FD6A0",
     "warning": "#F2C46B",
     "danger": "#F2908A"
+   },
+   "ansi": [
+    "#26233F",
+    "#F2908A",
+    "#8FD6A0",
+    "#F4C98A",
+    "#9DB2F2",
+    "#D9A4E0",
+    "#5FD4C6",
+    "#CBC0CF",
+    "#A497AE",
+    "#F7A8A2",
+    "#A9E3B6",
+    "#F8DCA8",
+    "#B9C8F6",
+    "#E6C0EC",
+    "#88E2D7",
+    "#F1E8E4"
+   ],
+   "derived": {
+    "on_accent": "#17152A",
+    "turquoise_soft": "#2C4453",
+    "danger_soft": "#4C3546",
+    "nv_cursorline": "#22203A",
+    "nv_func": "#9DB2F2",
+    "nv_keyword": "#D9A4E0",
+    "nv_module": "#88E2D7"
    }
   },
   {
@@ -66,6 +120,33 @@ window.SV_DATA = {
     "success": "#93CDA2",
     "warning": "#E5C07E",
     "danger": "#E99A8E"
+   },
+   "ansi": [
+    "#262938",
+    "#E99A8E",
+    "#93CDA2",
+    "#E5C07E",
+    "#9EB0DE",
+    "#C9A8D6",
+    "#7FC9C0",
+    "#C1BCC4",
+    "#9C98A6",
+    "#F0AEA4",
+    "#A9DAB5",
+    "#EFD3A0",
+    "#B6C4E8",
+    "#D9C0E3",
+    "#9DD8D0",
+    "#E7E2E0"
+   ],
+   "derived": {
+    "on_accent": "#181A26",
+    "turquoise_soft": "#33454E",
+    "danger_soft": "#4B3B43",
+    "nv_cursorline": "#232534",
+    "nv_func": "#9EB0DE",
+    "nv_keyword": "#C9A8D6",
+    "nv_module": "#9DD8D0"
    }
   },
   {
@@ -88,6 +169,33 @@ window.SV_DATA = {
     "success": "#8ED49B",
     "warning": "#F0BE6E",
     "danger": "#F09A86"
+   },
+   "ansi": [
+    "#1B2E34",
+    "#F09A86",
+    "#8ED49B",
+    "#EED79A",
+    "#86B4E8",
+    "#D3A6D8",
+    "#5EC9D6",
+    "#C1CFCB",
+    "#98ACA8",
+    "#F5AE9E",
+    "#A6E0B0",
+    "#F5E4B4",
+    "#A5C8F0",
+    "#E2C0E6",
+    "#86DAE3",
+    "#EEF2EC"
+   ],
+   "derived": {
+    "on_accent": "#0F1C20",
+    "turquoise_soft": "#24484F",
+    "danger_soft": "#443E3D",
+    "nv_cursorline": "#182A30",
+    "nv_func": "#86B4E8",
+    "nv_keyword": "#D3A6D8",
+    "nv_module": "#86DAE3"
    }
   },
   {
@@ -110,6 +218,33 @@ window.SV_DATA = {
     "success": "#86D39A",
     "warning": "#F4CF77",
     "danger": "#F49480"
+   },
+   "ansi": [
+    "#182C31",
+    "#F49480",
+    "#86D39A",
+    "#F4CF77",
+    "#7FB6E6",
+    "#E2A3C2",
+    "#4FC7C9",
+    "#D2C8B6",
+    "#A99E8C",
+    "#F8AA98",
+    "#A0DFB0",
+    "#F8DE9E",
+    "#A0C8EE",
+    "#ECBED4",
+    "#79D8DA",
+    "#F6EFE2"
+   ],
+   "derived": {
+    "on_accent": "#0C1A1D",
+    "turquoise_soft": "#1F464A",
+    "danger_soft": "#433B3A",
+    "nv_cursorline": "#15282D",
+    "nv_func": "#7FB6E6",
+    "nv_keyword": "#E2A3C2",
+    "nv_module": "#79D8DA"
    }
   },
   {
@@ -132,6 +267,33 @@ window.SV_DATA = {
     "success": "#A7D27A",
     "warning": "#EDCB74",
     "danger": "#EF9A90"
+   },
+   "ansi": [
+    "#1D273C",
+    "#EF9A90",
+    "#A7D27A",
+    "#EDCB74",
+    "#7FB3F0",
+    "#C7A6E8",
+    "#63C7B4",
+    "#C4CBD8",
+    "#9AA4B6",
+    "#F4AEA6",
+    "#BBDF95",
+    "#F3DA9A",
+    "#A2C8F5",
+    "#D8C0F0",
+    "#86D6C6",
+    "#EEF1F6"
+   ],
+   "derived": {
+    "on_accent": "#101726",
+    "turquoise_soft": "#26434D",
+    "danger_soft": "#453945",
+    "nv_cursorline": "#1A2337",
+    "nv_func": "#7FB3F0",
+    "nv_keyword": "#C7A6E8",
+    "nv_module": "#86D6C6"
    }
   },
   {
@@ -154,6 +316,33 @@ window.SV_DATA = {
     "success": "#2C7642",
     "warning": "#8A5A0C",
     "danger": "#923830"
+   },
+   "ansi": [
+    "#2A2F45",
+    "#A8433A",
+    "#2C7642",
+    "#8A5A0C",
+    "#365E92",
+    "#8A4A8C",
+    "#1D736E",
+    "#F2EBE6",
+    "#5E6278",
+    "#A84D45",
+    "#327648",
+    "#8E5F0E",
+    "#436A9E",
+    "#905292",
+    "#21746E",
+    "#FBF6F2"
+   ],
+   "derived": {
+    "on_accent": "#FBF7F3",
+    "turquoise_soft": "#D7DDD9",
+    "danger_soft": "#E9D7D3",
+    "nv_cursorline": "#F4EDE9",
+    "nv_func": "#365E92",
+    "nv_keyword": "#8A4A8C",
+    "nv_module": "#21746E"
    }
   },
   {
@@ -176,6 +365,33 @@ window.SV_DATA = {
     "success": "#7CCB8E",
     "warning": "#E8B35A",
     "danger": "#EC9A79"
+   },
+   "ansi": [
+    "#222630",
+    "#EC9A79",
+    "#7CCB8E",
+    "#D9B66C",
+    "#8FB0E8",
+    "#D3A2D6",
+    "#5FC4B8",
+    "#C2BCAE",
+    "#9A9588",
+    "#F0A688",
+    "#9BDDAA",
+    "#F0D79C",
+    "#AFC6F0",
+    "#E4BFE6",
+    "#86D9CE",
+    "#ECE6D8"
+   ],
+   "derived": {
+    "on_accent": "#14171D",
+    "turquoise_soft": "#294245",
+    "danger_soft": "#483837",
+    "nv_cursorline": "#1F222B",
+    "nv_func": "#8FB0E8",
+    "nv_keyword": "#D3A2D6",
+    "nv_module": "#86D9CE"
    }
   },
   {
@@ -198,6 +414,33 @@ window.SV_DATA = {
     "success": "#23774A",
     "warning": "#9A5B00",
     "danger": "#B3261E"
+   },
+   "ansi": [
+    "#13203F",
+    "#B3261E",
+    "#23774A",
+    "#9A5B00",
+    "#1D44C2",
+    "#7B2E8F",
+    "#0A6E6D",
+    "#D6DCE8",
+    "#5D6785",
+    "#8E1D17",
+    "#1A6440",
+    "#7A4800",
+    "#15339A",
+    "#5E2070",
+    "#08585A",
+    "#FFFDF8"
+   ],
+   "derived": {
+    "on_accent": "#FFFDF8",
+    "turquoise_soft": "#DDE9E5",
+    "danger_soft": "#F4DFD9",
+    "nv_cursorline": "#F4F5F6",
+    "nv_func": "#1D44C2",
+    "nv_keyword": "#7B2E8F",
+    "nv_module": "#08585A"
    }
   },
   {
@@ -220,6 +463,33 @@ window.SV_DATA = {
     "success": "#62D394",
     "warning": "#F2B54A",
     "danger": "#FF8577"
+   },
+   "ansi": [
+    "#1B2752",
+    "#FF8577",
+    "#62D394",
+    "#F2B54A",
+    "#86A8FF",
+    "#D7A1F0",
+    "#4FD1C5",
+    "#B6C0DC",
+    "#8E9AC0",
+    "#FFA89D",
+    "#8AE3B0",
+    "#F7CB7A",
+    "#A9C1FF",
+    "#E6C0F7",
+    "#7FE0D7",
+    "#EEF1F8"
+   ],
+   "derived": {
+    "on_accent": "#0C1430",
+    "turquoise_soft": "#20455C",
+    "danger_soft": "#47344B",
+    "nv_cursorline": "#18234A",
+    "nv_func": "#86A8FF",
+    "nv_keyword": "#D7A1F0",
+    "nv_module": "#7FE0D7"
    }
   }
  ],
@@ -230,7 +500,8 @@ window.SV_DATA = {
    "key": [
     "SUPER",
     "Space"
-   ]
+   ],
+   "keys": "open"
   },
   {
    "id": "app:terminal",
@@ -238,7 +509,8 @@ window.SV_DATA = {
    "key": [
     "SUPER",
     "Return"
-   ]
+   ],
+   "keys": "open"
   },
   {
    "id": "app:files",
@@ -246,7 +518,8 @@ window.SV_DATA = {
    "key": [
     "SUPER",
     "E"
-   ]
+   ],
+   "keys": "open"
   },
   {
    "id": "app:browser",
@@ -254,7 +527,8 @@ window.SV_DATA = {
    "key": [
     "SUPER",
     "B"
-   ]
+   ],
+   "keys": "open"
   },
   {
    "id": "app:editor",
@@ -262,7 +536,8 @@ window.SV_DATA = {
    "key": [
     "SUPER",
     "N"
-   ]
+   ],
+   "keys": "open"
   },
   {
    "id": "shell:projects",
@@ -271,7 +546,10 @@ window.SV_DATA = {
    "key": [
     "SUPER",
     "P"
-   ]
+   ],
+   "icon": "folder",
+   "words": "projects switch workspace",
+   "keys": "open"
   },
   {
    "id": "panel:project",
@@ -281,7 +559,10 @@ window.SV_DATA = {
     "SUPER",
     "CTRL",
     "N"
-   ]
+   ],
+   "icon": "plus",
+   "words": "new project add folder repository repo git open workspace",
+   "keys": "open"
   },
   {
    "id": "window:close",
@@ -289,7 +570,8 @@ window.SV_DATA = {
    "key": [
     "SUPER",
     "Q"
-   ]
+   ],
+   "keys": "window"
   },
   {
    "id": "window:fullscreen",
@@ -297,7 +579,8 @@ window.SV_DATA = {
    "key": [
     "SUPER",
     "F"
-   ]
+   ],
+   "keys": "window"
   },
   {
    "id": "window:float",
@@ -305,7 +588,8 @@ window.SV_DATA = {
    "key": [
     "SUPER",
     "T"
-   ]
+   ],
+   "keys": "window"
   },
   {
    "id": "window:last",
@@ -313,7 +597,8 @@ window.SV_DATA = {
    "key": [
     "SUPER",
     "Tab"
-   ]
+   ],
+   "keys": "window"
   },
   {
    "id": "family:focus",
@@ -321,7 +606,9 @@ window.SV_DATA = {
    "key": [
     "SUPER",
     "←↑↓→"
-   ]
+   ],
+   "keys": "window",
+   "family": "focus"
   },
   {
    "id": "family:move",
@@ -330,7 +617,9 @@ window.SV_DATA = {
     "SUPER",
     "SHIFT",
     "←↑↓→"
-   ]
+   ],
+   "keys": "window",
+   "family": "move"
   },
   {
    "id": "family:workspace",
@@ -338,7 +627,9 @@ window.SV_DATA = {
    "key": [
     "SUPER",
     "1-9"
-   ]
+   ],
+   "keys": "window",
+   "family": "workspace"
   },
   {
    "id": "family:send",
@@ -347,7 +638,9 @@ window.SV_DATA = {
     "SUPER",
     "SHIFT",
     "1-9"
-   ]
+   ],
+   "keys": "window",
+   "family": "send"
   },
   {
    "id": "family:drag",
@@ -355,7 +648,9 @@ window.SV_DATA = {
    "key": [
     "SUPER",
     "Mouse"
-   ]
+   ],
+   "keys": "window",
+   "family": "mouse"
   },
   {
    "id": "shell:barmode",
@@ -364,7 +659,10 @@ window.SV_DATA = {
    "key": [
     "SUPER",
     "X"
-   ]
+   ],
+   "icon": "keyboard",
+   "words": "bar mode keyboard letters every part by its letter",
+   "keys": "system"
   },
   {
    "id": "panel:wifi",
@@ -374,7 +672,10 @@ window.SV_DATA = {
     "SUPER",
     "CTRL",
     "W"
-   ]
+   ],
+   "icon": "wifi",
+   "words": "wifi wireless network internet",
+   "keys": "system"
   },
   {
    "id": "panel:bluetooth",
@@ -384,7 +685,10 @@ window.SV_DATA = {
     "SUPER",
     "CTRL",
     "B"
-   ]
+   ],
+   "icon": "bluetooth",
+   "words": "bluetooth headphones pair",
+   "keys": "system"
   },
   {
    "id": "panel:sound",
@@ -394,7 +698,10 @@ window.SV_DATA = {
     "SUPER",
     "CTRL",
     "A"
-   ]
+   ],
+   "icon": "volume",
+   "words": "sound audio volume speaker microphone",
+   "keys": "system"
   },
   {
    "id": "panel:display",
@@ -404,7 +711,10 @@ window.SV_DATA = {
     "SUPER",
     "CTRL",
     "D"
-   ]
+   ],
+   "icon": "sun",
+   "words": "display brightness night light monitor screen resolution scale refresh hz",
+   "keys": "system"
   },
   {
    "id": "panel:battery",
@@ -414,7 +724,10 @@ window.SV_DATA = {
     "SUPER",
     "CTRL",
     "P"
-   ]
+   ],
+   "icon": "zap",
+   "words": "battery power profile performance saver",
+   "keys": "system"
   },
   {
    "id": "panel:media",
@@ -424,7 +737,10 @@ window.SV_DATA = {
     "SUPER",
     "CTRL",
     "U"
-   ]
+   ],
+   "icon": "music",
+   "words": "media music player playing song video pause play next",
+   "keys": "system"
   },
   {
    "id": "panel:calendar",
@@ -434,7 +750,10 @@ window.SV_DATA = {
     "SUPER",
     "CTRL",
     "C"
-   ]
+   ],
+   "icon": "calendar",
+   "words": "calendar date month jalali persian",
+   "keys": "system"
   },
   {
    "id": "panel:notifications",
@@ -444,12 +763,17 @@ window.SV_DATA = {
     "SUPER",
     "CTRL",
     "I"
-   ]
+   ],
+   "icon": "bell",
+   "words": "notifications notification centre center history bell messages",
+   "keys": "system"
   },
   {
    "id": "menu:keyboard",
    "title": "Keyboard",
-   "group": "setup"
+   "group": "setup",
+   "icon": "languages",
+   "words": "keyboard layout layouts language languages typing persian farsi input switch repeat wait held key touchpad mouse pointer scrolling tap speed"
   },
   {
    "id": "panel:keyboard",
@@ -458,7 +782,10 @@ window.SV_DATA = {
     "SUPER",
     "CTRL",
     "K"
-   ]
+   ],
+   "icon": "languages",
+   "words": "keyboard layout language typing now switch",
+   "keys": "system"
   },
   {
    "id": "panel:updates",
@@ -468,12 +795,17 @@ window.SV_DATA = {
     "SUPER",
     "CTRL",
     "G"
-   ]
+   ],
+   "icon": "download",
+   "words": "updates update upgrade packages snapshots",
+   "keys": "system"
   },
   {
    "id": "shell:earlier",
    "title": "Earlier systems",
-   "group": "update"
+   "group": "update",
+   "icon": "history",
+   "words": "earlier systems rollback roll back snapshot undo update"
   },
   {
    "id": "panel:firmware",
@@ -483,12 +815,17 @@ window.SV_DATA = {
     "SUPER",
     "CTRL",
     "F"
-   ]
+   ],
+   "icon": "chip",
+   "words": "firmware fwupd bios uefi device version lvfs update",
+   "keys": "system"
   },
   {
    "id": "sys:time-sync",
    "title": "Set time from network",
-   "group": "update"
+   "group": "update",
+   "icon": "clock",
+   "words": "time clock ntp sync network date"
   },
   {
    "id": "panel:time",
@@ -498,39 +835,54 @@ window.SV_DATA = {
     "SUPER",
     "CTRL",
     "T"
-   ]
+   ],
+   "icon": "globe",
+   "words": "time zone timezone clock date region city",
+   "keys": "system"
   },
   {
    "id": "sys:password",
    "title": "Change password",
-   "group": "update"
+   "group": "update",
+   "icon": "lock",
+   "words": "password passwd account login"
   },
   {
    "id": "sys:wifi-restart",
    "title": "Restart Wi-Fi",
-   "group": "update"
+   "group": "update",
+   "icon": "wifi",
+   "words": "restart wifi wireless network reset"
   },
   {
    "id": "sys:bluetooth-restart",
    "title": "Restart Bluetooth",
-   "group": "update"
+   "group": "update",
+   "icon": "bluetooth",
+   "words": "restart bluetooth reset"
   },
   {
    "id": "sys:sound-restart",
    "title": "Restart sound",
-   "group": "update"
+   "group": "update",
+   "icon": "volume",
+   "words": "restart sound audio pipewire wireplumber reset"
   },
   {
    "id": "sys:shell-restart",
    "title": "Restart desktop shell",
-   "group": "update"
+   "group": "update",
+   "icon": "refresh",
+   "words": "restart desktop shell bar panels reload"
   },
   {
    "id": "family:hardware",
    "title": "Volume, brightness and media keys",
    "key": [
     "Fn keys"
-   ]
+   ],
+   "keys": "system",
+   "family": "hardware"
   },
   {
    "id": "shell:focus",
@@ -539,7 +891,10 @@ window.SV_DATA = {
    "key": [
     "SUPER",
     "M"
-   ]
+   ],
+   "icon": "clock",
+   "words": "focus timer pomodoro",
+   "keys": "tools"
   },
   {
    "id": "tool:screenshot",
@@ -549,7 +904,10 @@ window.SV_DATA = {
     "SUPER",
     "SHIFT",
     "S"
-   ]
+   ],
+   "icon": "camera",
+   "words": "screenshot capture grab",
+   "keys": "tools"
   },
   {
    "id": "panel:keys",
@@ -558,7 +916,10 @@ window.SV_DATA = {
    "key": [
     "SUPER",
     "/"
-   ]
+   ],
+   "icon": "keyboard",
+   "words": "keys shortcuts bindings",
+   "keys": "tools"
   },
   {
    "id": "shell:themes",
@@ -568,87 +929,122 @@ window.SV_DATA = {
     "SUPER",
     "SHIFT",
     "T"
-   ]
+   ],
+   "icon": "brush",
+   "words": "themes theme dark light night day by hour accent colour color palette try look",
+   "keys": "system"
   },
   {
    "id": "menu:appearance",
    "title": "Appearance",
-   "group": "style"
+   "group": "style",
+   "icon": "brush",
+   "words": "appearance border gaps text size font wallpaper background edge look"
   },
   {
    "id": "menu:install:languages",
    "title": "Languages",
-   "group": "install"
+   "group": "install",
+   "icon": "code",
+   "words": "install languages programming rust go node javascript typescript python c cpp java kotlin zig ruby php dotnet csharp lua elixir compiler"
   },
   {
    "id": "menu:install:browsers",
    "title": "Browsers",
-   "group": "install"
+   "group": "install",
+   "icon": "globe",
+   "words": "install browsers browser web firefox vivaldi tor qutebrowser internet"
   },
   {
    "id": "menu:install:development",
    "title": "Development",
-   "group": "install"
+   "group": "install",
+   "icon": "terminal",
+   "words": "install development docker containers code editor zed database postgresql mariadb valkey redis dbeaver"
   },
   {
    "id": "menu:install:office",
    "title": "Office",
-   "group": "install"
+   "group": "install",
+   "icon": "book-open",
+   "words": "install office documents spreadsheets slides libreoffice notes obsidian xournal pdf"
   },
   {
    "id": "menu:install:media",
    "title": "Media",
-   "group": "install"
+   "group": "install",
+   "icon": "image",
+   "words": "install media design photo gimp inkscape krita blender obs video kdenlive audio audacity"
   },
   {
    "id": "menu:install:messaging",
    "title": "Messaging",
-   "group": "install"
+   "group": "install",
+   "icon": "message-square",
+   "words": "install messaging chat telegram signal discord"
   },
   {
    "id": "menu:install:fonts",
    "title": "Fonts",
-   "group": "install"
+   "group": "install",
+   "icon": "type",
+   "words": "install fonts typefaces cjk chinese japanese korean liberation fira cascadia"
   },
   {
    "id": "shell:bartop",
    "title": "Move the bar to the top",
-   "group": "style"
+   "group": "style",
+   "icon": "arrow-up",
+   "words": "bar top move position edge"
   },
   {
    "id": "shell:barbottom",
    "title": "Move the bar to the bottom",
-   "group": "style"
+   "group": "style",
+   "icon": "arrow-down",
+   "words": "bar bottom move position edge"
   },
   {
    "id": "toggle:dnd",
    "title": "Do not disturb",
-   "group": "switches"
+   "group": "switches",
+   "icon": "bell-off",
+   "words": "dnd do not disturb notifications quiet silent"
   },
   {
    "id": "toggle:night",
    "title": "Night light",
-   "group": "switches"
+   "group": "switches",
+   "icon": "moon",
+   "words": "night light warm blue light"
   },
   {
    "id": "toggle:awake",
    "title": "Keep awake",
-   "group": "switches"
+   "group": "switches",
+   "icon": "coffee",
+   "words": "keep awake caffeine inhibit idle sleep"
   },
   {
    "id": "toggle:mic",
    "title": "Microphone mute",
-   "group": "switches"
+   "group": "switches",
+   "icon": "mic-off",
+   "words": "microphone mic mute"
   },
   {
    "id": "tool:screen",
    "title": "Screenshot of the screen",
-   "group": "tools"
+   "group": "tools",
+   "icon": "camera",
+   "words": "screenshot whole screen full"
   },
   {
    "id": "tool:record",
    "title": "Record the screen",
-   "group": "tools"
+   "group": "tools",
+   "icon": "video",
+   "words": "record screen video recording"
   },
   {
    "id": "panel:about",
@@ -658,12 +1054,17 @@ window.SV_DATA = {
     "SUPER",
     "CTRL",
     "O"
-   ]
+   ],
+   "icon": "info",
+   "words": "about system version kernel computer hardware memory disk",
+   "keys": "system"
   },
   {
    "id": "sys:doctor",
    "title": "Health check",
-   "group": "system"
+   "group": "system",
+   "icon": "heart",
+   "words": "health check doctor diagnose problems"
   },
   {
    "id": "power:lock",
@@ -673,37 +1074,52 @@ window.SV_DATA = {
     "SUPER",
     "CTRL",
     "L"
-   ]
+   ],
+   "icon": "lock",
+   "words": "lock screen",
+   "keys": "system"
   },
   {
    "id": "power:suspend",
    "title": "Sleep",
-   "group": "system"
+   "group": "system",
+   "icon": "moon",
+   "words": "sleep suspend"
   },
   {
    "id": "power:hibernate",
    "title": "Hibernate",
-   "group": "system"
+   "group": "system",
+   "icon": "moon",
+   "words": "hibernate suspend to disk"
   },
   {
    "id": "power:logout",
    "title": "Log out",
-   "group": "system"
+   "group": "system",
+   "icon": "log-out",
+   "words": "log out logout exit"
   },
   {
    "id": "power:reboot",
    "title": "Restart",
-   "group": "system"
+   "group": "system",
+   "icon": "rotate",
+   "words": "restart reboot"
   },
   {
    "id": "power:firmware",
    "title": "Restart into firmware setup",
-   "group": "system"
+   "group": "system",
+   "icon": "settings",
+   "words": "firmware setup uefi bios restart"
   },
   {
    "id": "power:poweroff",
    "title": "Shut down",
-   "group": "system"
+   "group": "system",
+   "icon": "power",
+   "words": "shut down shutdown power off"
   },
   {
    "id": "panel:power",
@@ -712,7 +1128,92 @@ window.SV_DATA = {
     "SUPER",
     "CTRL",
     "Esc"
-   ]
+   ],
+   "icon": "power",
+   "words": "power off restart log out shut down",
+   "keys": "system"
   }
+ ],
+ "groups": [
+  {
+   "id": "apps",
+   "title": "Apps",
+   "icon": "layout-grid",
+   "words": "apps applications programs"
+  },
+  {
+   "id": "projects",
+   "title": "Projects",
+   "icon": "folder",
+   "words": "projects workspace repository"
+  },
+  {
+   "id": "style",
+   "title": "Style",
+   "icon": "brush",
+   "words": "style appearance look theme"
+  },
+  {
+   "id": "setup",
+   "title": "Setup",
+   "icon": "sliders",
+   "words": "setup settings preferences"
+  },
+  {
+   "id": "switches",
+   "title": "Switches",
+   "icon": "toggle",
+   "words": "switches toggles quick"
+  },
+  {
+   "id": "tools",
+   "title": "Tools",
+   "icon": "wrench",
+   "words": "tools capture screenshot record"
+  },
+  {
+   "id": "install",
+   "title": "Install",
+   "icon": "plus",
+   "words": "install add apps programs languages browsers software store"
+  },
+  {
+   "id": "update",
+   "title": "Update",
+   "icon": "download",
+   "words": "update upgrade firmware earlier systems rollback time zone password restart wifi bluetooth sound shell"
+  },
+  {
+   "id": "system",
+   "title": "System",
+   "icon": "info",
+   "words": "system about health lock sleep hibernate log out restart shut down power"
+  }
+ ],
+ "key_groups": [
+  {
+   "id": "open",
+   "title": "Open"
+  },
+  {
+   "id": "window",
+   "title": "Window"
+  },
+  {
+   "id": "system",
+   "title": "System"
+  },
+  {
+   "id": "tools",
+   "title": "Tools"
+  }
+ ],
+ "top_keys": [
+  "shell:launcher",
+  "app:terminal",
+  "app:files",
+  "window:close",
+  "panel:keys",
+  "power:lock"
  ]
 };
